@@ -71,9 +71,9 @@ Regenerate: `README_SCREENSHOTS=1 BASE_URL=http://127.0.0.1:3010 npx playwright 
 
 ## How it was built
 
-I came into software between intern and junior, in a hiring freeze that would not give production experience to anyone who did not already have it. Toy CRUD and LeetCode do not close that gap. This clinic OS was the challenge I set myself: ship something with real invariants — no double-booking, no tenant leak, no UUID in a manager-facing table — or admit I could not.
+This clinic OS was a challenge with real invariants: no double-booking, no tenant leak, no UUID in a manager-facing table. In a system like this the hard part is not the screens. It is concurrency, tenancy, RBAC drift, outbox semantics, lock lifetimes and adversarial review.
 
-I did not have a senior team. I also did not have, as internalized skill, the knowledge that actually decides whether a system like this holds: concurrency, tenancy, RBAC drift, outbox semantics, lock lifetimes, adversarial review. That knowledge exists; it just was not in my hands yet. So I wrote it down as rules an agent would have to follow, and I sat in the seat of the person who routes, refuses, and publishes.
+I wrote that knowledge down as rules an agent would have to follow, and I sat in the seat of the person who routes, refuses, and publishes.
 
 That rule system became **[LEO — Lead Engineering Orchestrator](https://github.com/alex-zaporozhan/leo)**. MedCore is the first end-to-end product it shipped, when LEO was thinner than the 41-law / 22-role constitution it is now. Later client work made the laws sharper. This repository is the debut, not the polished flagship — published with the scars visible, because a cleaned-up demo would prove the wrong thing.
 
